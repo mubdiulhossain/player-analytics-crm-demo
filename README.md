@@ -8,7 +8,7 @@ A Laravel backend API that turns raw gameplay events into business metrics, so a
   <img src="assets/overview.png" alt="Project overview" width="80%">
 </p>
 <p align="center">
-  <em>Project overview.</em>
+  <em>Dashboard Homepage</em>
 </p>
 
 ## Overview
