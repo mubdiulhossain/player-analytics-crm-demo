@@ -14,8 +14,9 @@ A Laravel backend API that turns raw gameplay events into business metrics, so a
 ## Overview
 
 A game company needed a clear view of how its games were doing. Decisions about what to build or fix depend on numbers like how many players join, how long they stay, and how many leave.
+ 
+The backend collects a small set of events from the game and calculates these metrics on demand. The system works with multiple games at once. For this case study, one demo game is shown, with data from May 2021 to September 2021.
 
-I built the backend that collects a small set of events from the game and calculates these metrics on demand. The system works with multiple games at once. For this case study, one demo game is shown, with data from May 2021 to September 2021.
 
 **Key metrics at a glance**
 - **Players:** total, new, and average players per day, week, month, and year
@@ -84,8 +85,8 @@ All metrics can be extracted for a given time frame.
 ## 4. Frontend
 
 The frontend was part of the same Laravel application, and the metrics were fetched with AJAX (the JavaScript side) as JSON.
-
-- **Developer interface (my part):** I built a simple web interface to display the raw data, mainly for debugging and checking that each metric was correct.
+ 
+- **Developer interface (backend):** a simple web interface displays the raw data, mainly for debugging and checking that each metric is correct.
 - **Main interface (frontend team):** a separate frontend team built the graphs on top of the same JSON endpoints. That work is theirs, and it is not shown in this repository.
 
 ---
